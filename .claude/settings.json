@@ -1,0 +1,19 @@
+{
+    "hooks": {
+      "UserPromptSubmit": [
+        {
+          "hooks": [
+            {
+              "type": "command",
+              "command": "uv run /Users/lasha/.claude/hooks/append-ultrathink.py"
+            }
+          ]
+        }
+      ]
+    },
+    "statusLine": {
+      "type": "command",
+      "command": "bun x ccusage statusline"
+    },
+    "model": "opusplan"
+  }
